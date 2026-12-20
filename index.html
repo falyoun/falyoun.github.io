@@ -2,9 +2,56 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Arca</title>
-  <meta http-equiv="refresh" content="0; url=/arca/">
-  <link rel="canonical" href="https://falyoun.github.io/arca/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arca — a private, encrypted document vault</title>
+  <meta name="description" content="Arca is a personal document vault for Mac and Android. Files are encrypted on your device; an optional backup goes to your own Google Drive, encrypted.">
+  <link rel="icon" href="/arca/logo.svg">
+  <link rel="canonical" href="https://falyoun.github.io/">
+  <link rel="stylesheet" href="/arca/style.css">
 </head>
-<body><p><a href="/arca/">Go to Arca</a></p></body>
+<body>
+  <header>
+    <img src="/arca/logo.svg" alt="Arca logo: a gold key on burgundy">
+    <h1>Arca</h1>
+    <p>A private, encrypted vault for your personal documents, on your Mac and your Android phone.</p>
+    <a class="download" href="https://github.com/falyoun/arca/releases/latest/download/Arca.apk">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.87 3.23A11.4 11.4 0 0 0 12 8.15c-1.77 0-3.43.39-4.91 1l-1.87-3.23a.38.38 0 1 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+      <span><b>Download for Android</b><small>Latest version · APK</small></span>
+    </a>
+    <p class="howto">On your phone: tap the button, open the downloaded file, and allow installing from your browser if asked. Updates install over the old version and keep your vault.</p>
+  </header>
+
+  <main>
+    <h2>What Arca is</h2>
+    <p>
+      Arca keeps important personal documents (IDs, contracts, statements, certificates) in one organized place,
+      with folders, tags, notes and expiry reminders. It is a personal app, made for its owner and family,
+      and is not sold or offered to the public.
+    </p>
+
+    <div class="cards">
+      <div class="card"><b>Encrypted on your device</b><p>Every file is encrypted before it is stored, with a key made from your passphrase. Without it, nothing can be read.</p></div>
+      <div class="card"><b>No servers, no tracking</b><p>Arca has no accounts, no servers of its own, no analytics and no ads. Your files never pass through anyone else.</p></div>
+      <div class="card"><b>Your own Google Drive</b><p>Optional backup and sync to your own Google Drive. Only encrypted data is uploaded, so Google can't read it either.</p></div>
+    </div>
+
+    <h2>How Arca uses Google Drive</h2>
+    <p>
+      If you choose to connect Google Drive, Arca asks Google for one permission: to see and manage
+      <b>only the files Arca itself creates</b> (the <code>drive.file</code> scope). It cannot see or touch anything
+      else in your Drive. Arca stores its encrypted files in a folder named <b>Arca Vault</b> in your own Drive and
+      reads your account's email address only to show which account is connected.
+    </p>
+    <p class="note">
+      Arca's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.
+    </p>
+
+    <h2>Privacy</h2>
+    <p>Read the <a href="/arca/privacy.html">privacy policy</a> for exactly what Arca stores, where, and how to remove it, and the <a href="/arca/terms.html">terms of service</a>.</p>
+  </main>
+
+  <footer>Arca · a personal project · <a href="/arca/privacy.html">Privacy policy</a> · <a href="/arca/terms.html">Terms of service</a></footer>
+</body>
 </html>
